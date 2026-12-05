@@ -9,6 +9,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="preload" as="image" href="images/hero-small.webp" media="(max-width: 699px)" fetchpriority="high">
+    <link rel="preload" as="image" href="images/hero.webp" media="(min-width: 700px)" fetchpriority="high">
     <link rel="stylesheet" href="styles/base.css">
     <link rel="stylesheet" href="styles/home.css">
     <script src="scripts/main.js" defer></script>
@@ -28,7 +30,10 @@
 
     <main>
         <section class="hero">
-            <img src="images/hero.webp" alt="A table set with Ghanaian dishes at The Velvet Table" width="1200" height="600">
+            <picture>
+                <source media="(min-width: 700px)" srcset="images/hero.webp" width="1200" height="525">
+                <img src="images/hero-small.webp" alt="A table set with Ghanaian dishes at The Velvet Table" width="600" height="450" fetchpriority="high">
+            </picture>
             <div class="welcome">
                 <h1>Welcome to The Velvet Table</h1>
                 <p>Authentic Ghanaian dishes, served with warmth. Come hungry, leave happy.</p>
@@ -40,21 +45,21 @@
             <h2>Featured Dishes</h2>
             <div class="dishes">
                 <figure>
-                    <img src="images/jollof.webp" alt="Plate of jollof rice with chicken" width="600" height="450" loading="lazy">
+                    <img src="images/jollof.webp" alt="Plate of jollof rice with chicken" width="600" height="450" loading="lazy" decoding="async">
                     <figcaption>
                         <h3>Jollof Rice</h3>
                         <p>Smoky tomato rice served with grilled chicken.</p>
                     </figcaption>
                 </figure>
                 <figure>
-                    <img src="images/banku.webp" alt="Banku with grilled tilapia and pepper sauce" width="600" height="450" loading="lazy">
+                    <img src="images/banku.webp" alt="Banku with grilled tilapia and pepper sauce" width="600" height="450" loading="lazy" decoding="async">
                     <figcaption>
                         <h3>Banku and Tilapia</h3>
                         <p>Fermented corn dough with grilled tilapia and fresh pepper sauce.</p>
                     </figcaption>
                 </figure>
                 <figure>
-                    <img src="images/kelewele.webp" alt="Spiced fried plantain cubes" width="600" height="450" loading="lazy">
+                    <img src="images/kelewele.webp" alt="Spiced fried plantain cubes" width="600" height="450" loading="lazy" decoding="async">
                     <figcaption>
                         <h3>Kelewele</h3>
                         <p>Ripe plantain cubes tossed in ginger and spice, then fried until golden.</p>
