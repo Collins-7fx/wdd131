@@ -1,0 +1,128 @@
+/* --Hero-- */
+.hero img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.welcome {
+  padding: 1rem 0;
+  text-align: center;
+}
+
+.welcome h1 {
+  margin: 0 0 0.5rem;
+  color: var(--primary);
+  font-size: 2rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border: 2px solid var(--primary);
+  border-radius: 4px;
+  background-color: var(--primary);
+  color: var(--white);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.button:hover,
+.button:focus {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: var(--primary);
+}
+
+/* --Featured dishes-- */
+.featured h2,
+.info h2 {
+  color: var(--primary);
+  border-bottom: 3px solid var(--accent);
+  padding-bottom: 0.25rem;
+}
+
+.dishes {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.dishes figure {
+  margin: 0;
+  background-color: var(--white);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.dishes figure img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+figcaption {
+  padding: 0.75rem 1rem 1rem;
+}
+
+figcaption h3 {
+  margin: 0 0 0.25rem;
+  color: var(--primary);
+}
+
+figcaption p {
+  margin: 0;
+}
+
+/* --Hours and location-- */
+.info {
+  margin-top: 2rem;
+}
+
+.info ul {
+  margin: 0;
+  padding: 1rem;
+  list-style: none;
+  background-color: var(--white);
+  border-left: 6px solid var(--accent);
+  border-radius: 4px;
+}
+
+.info li {
+  margin: 0.5rem 0;
+}
+
+/* --Wide view-- */
+@media (min-width: 700px) {
+  .hero {
+    position: relative;
+  }
+
+  .hero img {
+    aspect-ratio: 16 / 7;
+  }
+
+  .welcome {
+    position: absolute;
+    left: 2rem;
+    bottom: 2rem;
+    max-width: 380px;
+    padding: 1.5rem;
+    background-color: var(--white);
+    border-radius: 8px;
+    text-align: left;
+  }
+
+  .welcome h1 {
+    font-size: 2.2rem;
+  }
+
+  .dishes {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

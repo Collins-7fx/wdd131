@@ -1,0 +1,135 @@
+form,
+.summary {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background-color: var(--white);
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+}
+
+.field {
+  margin-bottom: 1.25rem;
+}
+
+fieldset {
+  margin: 0 0 1.25rem;
+  padding: 0;
+  border: none;
+}
+
+label,
+legend {
+  display: block;
+  margin-bottom: 0.4rem;
+  padding: 0;
+  font-weight: 700;
+}
+
+.optional {
+  color: var(--primary);
+  font-weight: 400;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="date"],
+input[type="time"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid var(--text);
+  border-radius: 4px;
+  background-color: var(--white);
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0.5rem 0;
+}
+
+.check label {
+  margin: 0;
+  font-weight: 400;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  width: 1.5rem;
+  height: 1.5rem;
+  margin: 0;
+  accent-color: var(--primary);
+}
+
+input[type="submit"],
+.button {
+  display: inline-block;
+  width: 100%;
+  padding: 0.8rem;
+  border: 2px solid var(--primary);
+  border-radius: 4px;
+  background-color: var(--primary);
+  color: var(--white);
+  font: inherit;
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+input[type="submit"]:hover,
+input[type="submit"]:focus,
+.button:hover,
+.button:focus {
+  border-color: var(--accent);
+  background-color: var(--accent);
+  color: var(--primary);
+}
+
+/* --Confirmation summary-- */
+.summary h2 {
+  margin-top: 0;
+  color: var(--primary);
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.5rem 1rem;
+}
+
+dt {
+  font-weight: 700;
+}
+
+dd {
+  margin: 0;
+}
+
+@media (min-width: 700px) {
+  main {
+    max-width: 640px;
+  }
+
+  form,
+  .summary {
+    padding: 2rem;
+  }
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reserve a table at The Velvet Table. Choose your date, time, and party size, and we will confirm your booking.">
+    <meta name="author" content="Teye Collins">
+    <title>Reservations | The Velvet Table</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/forms.css">
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/reservations.js" defer></script>
+</head>
+<body>
+    <header>
+        <p class="site-title">The Velvet Table</p>
+        <button id="menu" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Reserve a Table</h1>
+        <p class="intro">Tell us when you would like to join us, and we will confirm your booking.</p>
+
+        <form action="confirmation.html" method="get">
+            <div class="field">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname" autocomplete="name" required>
+            </div>
+
+            <div class="field">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+            </div>
+
+            <div class="field">
+                <label for="email">Email <span class="optional">(Optional)</span></label>
+                <input type="email" id="email" name="email" autocomplete="email">
+            </div>
+
+            <div class="field">
+                <label for="date">Date</label>
+                <input type="date" id="date" name="date" required>
+            </div>
+
+            <div class="field">
+                <label for="time">Time</label>
+                <input type="time" id="time" name="time" min="11:00" max="21:30" required>
+            </div>
+
+            <div class="field">
+                <label for="guests">Number of Guests</label>
+                <select id="guests" name="guests" required>
+                    <option value="" disabled selected>Select party size ...</option>
+                </select>
+            </div>
+
+            <fieldset>
+                <legend>Seating Preference</legend>
+                <div class="check">
+                    <input type="radio" id="indoor" name="seating" value="indoor" required>
+                    <label for="indoor">Indoor</label>
+                </div>
+                <div class="check">
+                    <input type="radio" id="outdoor" name="seating" value="outdoor" required>
+                    <label for="outdoor">Outdoor</label>
+                </div>
+                <div class="check">
+                    <input type="radio" id="nopref" name="seating" value="no-preference" required>
+                    <label for="nopref">No preference</label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Is this a special occasion? <em>(Check all that apply)</em></legend>
+                <div class="check">
+                    <input type="checkbox" id="birthday" name="occasion" value="birthday">
+                    <label for="birthday">Birthday</label>
+                </div>
+                <div class="check">
+                    <input type="checkbox" id="anniversary" name="occasion" value="anniversary">
+                    <label for="anniversary">Anniversary</label>
+                </div>
+                <div class="check">
+                    <input type="checkbox" id="business" name="occasion" value="business">
+                    <label for="business">Business meal</label>
+                </div>
+            </fieldset>
+
+            <div class="field">
+                <label for="notes">Special Requests <span class="optional">(Optional)</span></label>
+                <textarea id="notes" name="notes" rows="4"></textarea>
+            </div>
+
+            <input type="submit" value="Book My Table">
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy;<span id="currentyear"></span> Teye Collins, Ghana</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>

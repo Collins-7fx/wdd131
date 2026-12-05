@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact The Velvet Table: find our address, phone number, and opening hours, or send us a message.">
+    <meta name="author" content="Teye Collins">
+    <title>Contact | The Velvet Table</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/forms.css">
+    <link rel="stylesheet" href="styles/contact.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+<body>
+    <header>
+        <p class="site-title">The Velvet Table</p>
+        <button id="menu" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Contact Us</h1>
+        <p class="intro">Questions about the menu, a large group, or an event? We would love to hear from you.</p>
+
+        <div class="contact-layout">
+            <section class="contact-info">
+                <h2>Find Us</h2>
+                <address>
+                    <p><strong>Address:</strong><br>12 Palm Street, Accra, Ghana</p>
+                    <p><strong>Phone:</strong><br><a href="tel:+233256273781">+233 25 627 3781</a></p>
+                    <p><strong>Email:</strong><br><a href="mailto:hello@thevelvettable.com">hello@thevelvettable.com</a></p>
+                </address>
+
+                <h2>Opening Hours</h2>
+                <ul>
+                    <li><strong>Monday to Friday:</strong> 11:00 am to 10:00 pm</li>
+                    <li><strong>Saturday and Sunday:</strong> 10:00 am to 11:00 pm</li>
+                </ul>
+            </section>
+
+            <form action="thanks.html" method="get">
+                <h2>Send a Message</h2>
+
+                <div class="field">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+                </div>
+
+                <div class="field">
+                    <label for="contactemail">Email</label>
+                    <input type="email" id="contactemail" name="email" autocomplete="email" required>
+                </div>
+
+                <div class="field">
+                    <label for="topic">Topic</label>
+                    <select id="topic" name="topic" required>
+                        <option value="" disabled selected>Select a topic ...</option>
+                        <option value="menu">Menu question</option>
+                        <option value="group">Large group or event</option>
+                        <option value="feedback">Feedback</option>
+                        <option value="other">Something else</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+
+                <input type="submit" value="Send Message">
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy;<span id="currentyear"></span> Teye Collins, Ghana</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>

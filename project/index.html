@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Velvet Table serves authentic Ghanaian dishes in a warm, welcoming setting. See our featured dishes, opening hours, and location.">
+    <meta name="author" content="Teye Collins">
+    <title>The Velvet Table | Ghanaian Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/home.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+<body>
+    <header>
+        <p class="site-title">The Velvet Table</p>
+        <button id="menu" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="images/hero.webp" alt="A table set with Ghanaian dishes at The Velvet Table" width="1200" height="600">
+            <div class="welcome">
+                <h1>Welcome to The Velvet Table</h1>
+                <p>Authentic Ghanaian dishes, served with warmth. Come hungry, leave happy.</p>
+                <a class="button" href="reservations.html">Reserve a Table</a>
+            </div>
+        </section>
+
+        <section class="featured">
+            <h2>Featured Dishes</h2>
+            <div class="dishes">
+                <figure>
+                    <img src="images/jollof.webp" alt="Plate of jollof rice with chicken" width="600" height="450" loading="lazy">
+                    <figcaption>
+                        <h3>Jollof Rice</h3>
+                        <p>Smoky tomato rice served with grilled chicken.</p>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <img src="images/banku.webp" alt="Banku with grilled tilapia and pepper sauce" width="600" height="450" loading="lazy">
+                    <figcaption>
+                        <h3>Banku and Tilapia</h3>
+                        <p>Fermented corn dough with grilled tilapia and fresh pepper sauce.</p>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <img src="images/kelewele.webp" alt="Spiced fried plantain cubes" width="600" height="450" loading="lazy">
+                    <figcaption>
+                        <h3>Kelewele</h3>
+                        <p>Ripe plantain cubes tossed in ginger and spice, then fried until golden.</p>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="info">
+            <h2>Hours and Location</h2>
+            <ul>
+                <li><strong>Monday to Friday:</strong> 11:00 am to 10:00 pm</li>
+                <li><strong>Saturday and Sunday:</strong> 10:00 am to 11:00 pm</li>
+                <li><strong>Address:</strong> 12 Palm Street, Accra, Ghana</li>
+                <li><strong>Phone:</strong> +233 25 627 3781</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;<span id="currentyear"></span> Teye Collins, Ghana</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>
